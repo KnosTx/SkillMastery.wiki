@@ -1,0 +1,1 @@
+This plugin that introduces a skill system, allowing players to level up and improve their abilities in areas like **Mining**, **Combat**, and **Athletics**. This plugin enhances gameplay by adding an RPG-like progression system.
